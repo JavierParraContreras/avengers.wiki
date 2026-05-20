@@ -1,6 +1,6 @@
 [HOME](Home)
 
-[1. Información](Contact)
+[1. Información de Contacto](Contact)
 
 [2. Información de Instalaciones](Instalaciones)
 
