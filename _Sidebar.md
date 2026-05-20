@@ -1,5 +1,8 @@
-# HEADER 
+[HOME](Home)
 
-## BODY
+[1. Información](Contact)
 
-### FOOTER
+[2. Información de Instalaciones](Instalaciones)
+
+3.[A cerca de Nosotros](About)
+
